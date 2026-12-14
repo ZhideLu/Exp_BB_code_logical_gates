@@ -21,8 +21,8 @@ Top: cumulative distributions of the error probabilities (x axis "Error"), dashe
            (Experiment_params/experiment setup.md: the other half is read as |2> and discarded), not plotted here
 Bottom: durations in a QEC cycle as horizontal bars (time runs to the right, as in panel b): 1Q 30 ns x 4
 layers, CZ 80 ns x 7 layers, and the measurement (Meas.) as two bars, the pulse and the photon ring-down,
-each the mean over the 18 check qubits with its standard deviation (readout_time; pulse + ring-down = 800 ns
-for every check qubit); x axis "Time (ns)", the 400 ns tick not labelled.
+each the mean over the 17 measured check qubits (X6 is not measured) with its standard deviation
+(readout_time; pulse + ring-down = 800 ns for every check qubit); x axis "Time (ns)", the 400 ns tick not labelled.
 Data: Experiment_params/gate_readout_error.xlsx; the means are those of `Experiment_params/experiment setup.md`.
 
 In the slide, the two plots form the group "panel c plots" (`GROUP`); re-running with IN.pptx and OUT.pptx
@@ -91,11 +91,11 @@ def load(path=XLSX):
                              if any(v is not None for v in r[1:])], float),
            'CZ': np.array([v for r in rows('CZ') for v in r[1:] if v is not None], float),
            'readout': np.array([1 - (r[1] + r[2] + r[3]) / 3 for r in rows('readout_3state') if r[0] != 'q_X6'], float)}
-    t = rows('readout_time')
+    t = [r for r in rows('readout_time') if r[0] != 'q_X6']
     times = {'pulse': np.array([r[1] for r in t], float), 'decay': np.array([r[2] for r in t], float),
              'length': np.array([r[3] for r in t], float)}
     assert len(err['1Q']) == 36 and len(err['idle']) == 36 and len(err['CZ']) == 102 and len(err['readout']) == 35
-    assert len(t) == 18 and np.allclose(times['pulse'] + times['decay'], times['length'])
+    assert len(t) == 17 and np.allclose(times['pulse'] + times['decay'], times['length'])
     return err, times
 
 
@@ -438,7 +438,7 @@ def build(inp=None, out=None, wb=None, pdf=None, panel_a_pdf=None, plots=FIGDIR)
     print(f'panel c: {w:.2f} x {HTOP + h_time:.2f} pt'
           + (f' (widened by {dx:.2f} pt; other panel narrowed, gaps/clearances {clear})' if dx else ''))
     print('means: ' + ', '.join(f'{k} {100 * v.mean():.3g}% (n = {len(v)})' for k, v in err.items()))
-    print(f'measurement (18 check qubits): pulse {pm:.0f} +- {sp:.0f} ns, photon ring-down {dm:.0f} +- {sdc:.0f} ns')
+    print(f'measurement (17 measured check qubits): pulse {pm:.0f} +- {sp:.0f} ns, photon ring-down {dm:.0f} +- {sdc:.0f} ns')
     if inp is not None and out is not None:
         pics = [add_picture(slide, p_err, x, y, 'plot errors'), add_picture(slide, p_time, x, y_time, 'plot times')]
         grp = slide.shapes.add_group_shape(pics)
