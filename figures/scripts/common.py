@@ -28,7 +28,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent          # figures/scripts
 FIGDIR = HERE.parent                            # figures/  (output: fig*.pptx, .pdf)
-REPO = HERE.parents[1]                          # Exp_logical_gates_BB_codes/
+REPO = HERE.parents[1]                          # Exp_BB_code_logical_gates/
 sys.path.insert(0, str(HERE))
 from figlib import FS, font_path, text_width
 

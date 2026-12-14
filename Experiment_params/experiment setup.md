@@ -1,4 +1,4 @@
-# Exp_logical_gates_BB_codes
+# Exp_BB_code_logical_gates
 
 1. The X6–L8 coupler on the chip is not functional, so the stabilizer of check X6 cannot be measured. In the memory experiment, the X6 syndrome is therefore not used in the decoding. In the decoding of transversal-gate interleaved randomized benchmarking (IRB) and its Z-, X-, and M-reference experiments, the transversal gates exchange X- and Z-type checks, so both checks, X6 and Z6, are left out of the decoding.
 2. The chip has no reset, so the accumulation of the check readouts has to be taken into account.

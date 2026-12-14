@@ -17,10 +17,6 @@ Here, we provide the codes for experimental data analysis and circuit-level Paul
 pip install numpy scipy matplotlib stim "relay-bp[stim]" mip
 ```
 
-To run the main-text figure generation and PDF inspection scripts in `figures/scripts/`, also install:
-```bash
-pip install fonttools openpyxl pypdf pdfplumber Pillow python-pptx lxml
-```
 
 ## Key folders/files and descriptions
 - `LG_BB_codes.py`  
@@ -66,7 +62,7 @@ To reproduce the experimental decoding and analysis results, run:
 - `Exp_GHZ_Bell/main_decoding.ipynb`  
   Decodes and analyzes the logical GHZ and Bell states (**Fig. 5a–c**).
 
-We note that multi-cycle decoding (`Exp_memory` and `Exp_transversal`) uses Relay-BP with an MIP fallback and saves checkpoints automatically (precomputed results are included in each folder). Single-cycle experiments (`Exp_reference`, `Exp_automorphism`, `Exp_fold`, `Exp_GHZ_Bell`) use an exact maximum-likelihood lookup table and complete within seconds.
+We note that multi-cycle decoding (`Exp_memory` and `Exp_transversal`) uses Relay-BP with an MIP fallback and saves checkpoints automatically (precomputed results are included in each folder). Single-cycle experiments (`Exp_reference`, `Exp_automorphism`, `Exp_fold`, `Exp_GHZ_Bell`) use an exact maximum-likelihood lookup table.
 
 ## Pauli simulation and error budget
 To simulate the memory experiment using the circuit-level Pauli noise model, run:
