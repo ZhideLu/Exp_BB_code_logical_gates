@@ -1,0 +1,254 @@
+{
+ "1cycle_merged_X.mat": {
+  "basis": "X",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:13",
+  "cycle_num": 1,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "338120:908e6756f8696163",
+  "seed": 20261121,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "1cycle_merged_Z.mat": {
+  "basis": "Z",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:02",
+  "cycle_num": 1,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "338163:88f7ba52a9cc88f0",
+  "seed": 20261120,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "2cycle_merged_X.mat": {
+  "basis": "X",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:14",
+  "cycle_num": 2,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "442375:1df87423435ea05a",
+  "seed": 20261131,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "2cycle_merged_Z.mat": {
+  "basis": "Z",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:03",
+  "cycle_num": 2,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "442434:ba2e1ff8eb10f070",
+  "seed": 20261130,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "3cycle_merged_X.mat": {
+  "basis": "X",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:15",
+  "cycle_num": 3,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "550553:71c8555dd880319e",
+  "seed": 20261141,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "3cycle_merged_Z.mat": {
+  "basis": "Z",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:04",
+  "cycle_num": 3,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "550520:4e2010c56ba7c36c",
+  "seed": 20261140,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "4cycle_merged_X.mat": {
+  "basis": "X",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:16",
+  "cycle_num": 4,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "659208:75e99a8664f03e7a",
+  "seed": 20261151,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "4cycle_merged_Z.mat": {
+  "basis": "Z",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:06",
+  "cycle_num": 4,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "659186:1045d1e25d8828f9",
+  "seed": 20261150,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "5cycle_merged_X.mat": {
+  "basis": "X",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:18",
+  "cycle_num": 5,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "767212:d471c7b4834affbd",
+  "seed": 20261161,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "5cycle_merged_Z.mat": {
+  "basis": "Z",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:08",
+  "cycle_num": 5,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "767519:195b7a8297fa9ff7",
+  "seed": 20261160,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "6cycle_merged_X.mat": {
+  "basis": "X",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:20",
+  "cycle_num": 6,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "875692:9609d32220ecf487",
+  "seed": 20261171,
+  "shots": 40000,
+  "stim": "1.16.0"
+ },
+ "6cycle_merged_Z.mat": {
+  "basis": "Z",
+  "circuit": "exp_circuit.py memory circuit with a uniformly random product input",
+  "created": "2026-12-08 17:26:10",
+  "cycle_num": 6,
+  "noise": {
+   "p_DD": 0.0257,
+   "p_check_misclassify": 0.01265,
+   "p_check_readout": 0.01265,
+   "p_crosstalk": 0.0,
+   "p_cz": 0.0105,
+   "p_data_misclassify": 0.0152,
+   "p_data_readout": 0.0152,
+   "p_idle": 0.0029,
+   "p_sq": 0.00092
+  },
+  "raw_sig": "875500:e9b58273903924bc",
+  "seed": 20261170,
+  "shots": 40000,
+  "stim": "1.16.0"
+ }
+}

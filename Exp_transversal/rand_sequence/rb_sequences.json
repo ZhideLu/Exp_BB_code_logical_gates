@@ -1,0 +1,4250 @@
+{
+ "meta": {
+  "code": "[[18,4,4]] BB",
+  "seed": 20261019,
+  "m_values": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "sequences_per_m": 20,
+  "protocol": "prep |0000>_L -> QEC -> m x [g_k + QEC] -> recovery -> Z readout (no QEC after recovery)",
+  "gate_convention": "ops are elementary single-qubit gates in time order (first acts first), applied identically to all 18 data qubits; [] = identity",
+  "recovery": "exact inverse of g_m...g_1 (physical single-qubit Clifford up to global phase)",
+  "schedule": "fixed CZ schedule of Table S1 in every QEC cycle",
+  "unitary_format": "2x2 matrix, entries [real, imag], global phase fixed"
+ },
+ "cliffords": [
+  {
+   "id": "C00",
+   "ops": [],
+   "pauli": "I",
+   "R1": "I",
+   "X_to": "+X",
+   "Z_to": "+Z",
+   "unitary": [
+    [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C01",
+   "ops": [
+    "X"
+   ],
+   "pauli": "X",
+   "R1": "I",
+   "X_to": "+X",
+   "Z_to": "-Z",
+   "unitary": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C02",
+   "ops": [
+    "Y"
+   ],
+   "pauli": "Y",
+   "R1": "I",
+   "X_to": "-X",
+   "Z_to": "-Z",
+   "unitary": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C03",
+   "ops": [
+    "Z"
+   ],
+   "pauli": "Z",
+   "R1": "I",
+   "X_to": "-X",
+   "Z_to": "+Z",
+   "unitary": [
+    [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C04",
+   "ops": [
+    "H"
+   ],
+   "pauli": "I",
+   "R1": "H",
+   "X_to": "+Z",
+   "Z_to": "+X",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.707107,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      -0.707107,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C05",
+   "ops": [
+    "X",
+    "H"
+   ],
+   "pauli": "X",
+   "R1": "H",
+   "X_to": "+Z",
+   "Z_to": "-X",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.707107,
+      0.0
+     ]
+    ],
+    [
+     [
+      -0.707107,
+      0.0
+     ],
+     [
+      0.707107,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C06",
+   "ops": [
+    "Y",
+    "H"
+   ],
+   "pauli": "Y",
+   "R1": "H",
+   "X_to": "-Z",
+   "Z_to": "-X",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      -0.707107,
+      0.0
+     ]
+    ],
+    [
+     [
+      -0.707107,
+      0.0
+     ],
+     [
+      -0.707107,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C07",
+   "ops": [
+    "Z",
+    "H"
+   ],
+   "pauli": "Z",
+   "R1": "H",
+   "X_to": "-Z",
+   "Z_to": "+X",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      -0.707107,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.707107,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C08",
+   "ops": [
+    "S"
+   ],
+   "pauli": "I",
+   "R1": "S",
+   "X_to": "+Y",
+   "Z_to": "+Z",
+   "unitary": [
+    [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C09",
+   "ops": [
+    "X",
+    "S"
+   ],
+   "pauli": "X",
+   "R1": "S",
+   "X_to": "+Y",
+   "Z_to": "-Z",
+   "unitary": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C10",
+   "ops": [
+    "Y",
+    "S"
+   ],
+   "pauli": "Y",
+   "R1": "S",
+   "X_to": "-Y",
+   "Z_to": "-Z",
+   "unitary": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C11",
+   "ops": [
+    "Z",
+    "S"
+   ],
+   "pauli": "Z",
+   "R1": "S",
+   "X_to": "-Y",
+   "Z_to": "+Z",
+   "unitary": [
+    [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C12",
+   "ops": [
+    "H",
+    "S"
+   ],
+   "pauli": "I",
+   "R1": "H,S",
+   "X_to": "+Z",
+   "Z_to": "+Y",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.707107,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      0.707107
+     ],
+     [
+      0.0,
+      -0.707107
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C13",
+   "ops": [
+    "X",
+    "H",
+    "S"
+   ],
+   "pauli": "X",
+   "R1": "H,S",
+   "X_to": "+Z",
+   "Z_to": "-Y",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.707107,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -0.707107
+     ],
+     [
+      0.0,
+      0.707107
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C14",
+   "ops": [
+    "Y",
+    "H",
+    "S"
+   ],
+   "pauli": "Y",
+   "R1": "H,S",
+   "X_to": "-Z",
+   "Z_to": "-Y",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      -0.707107,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -0.707107
+     ],
+     [
+      0.0,
+      -0.707107
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C15",
+   "ops": [
+    "Z",
+    "H",
+    "S"
+   ],
+   "pauli": "Z",
+   "R1": "H,S",
+   "X_to": "-Z",
+   "Z_to": "+Y",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      -0.707107,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      0.707107
+     ],
+     [
+      0.0,
+      0.707107
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C16",
+   "ops": [
+    "S",
+    "H"
+   ],
+   "pauli": "I",
+   "R1": "S,H",
+   "X_to": "-Y",
+   "Z_to": "+X",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      0.707107
+     ]
+    ],
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      -0.707107
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C17",
+   "ops": [
+    "X",
+    "S",
+    "H"
+   ],
+   "pauli": "X",
+   "R1": "S,H",
+   "X_to": "-Y",
+   "Z_to": "-X",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      -0.707107
+     ]
+    ],
+    [
+     [
+      -0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      -0.707107
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C18",
+   "ops": [
+    "Y",
+    "S",
+    "H"
+   ],
+   "pauli": "Y",
+   "R1": "S,H",
+   "X_to": "+Y",
+   "Z_to": "-X",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      0.707107
+     ]
+    ],
+    [
+     [
+      -0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      0.707107
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C19",
+   "ops": [
+    "Z",
+    "S",
+    "H"
+   ],
+   "pauli": "Z",
+   "R1": "S,H",
+   "X_to": "+Y",
+   "Z_to": "+X",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      -0.707107
+     ]
+    ],
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      0.707107
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C20",
+   "ops": [
+    "H",
+    "S",
+    "H"
+   ],
+   "pauli": "I",
+   "R1": "H,S,H",
+   "X_to": "+X",
+   "Z_to": "-Y",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      -0.707107
+     ]
+    ],
+    [
+     [
+      0.0,
+      -0.707107
+     ],
+     [
+      0.707107,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C21",
+   "ops": [
+    "X",
+    "H",
+    "S",
+    "H"
+   ],
+   "pauli": "X",
+   "R1": "H,S,H",
+   "X_to": "+X",
+   "Z_to": "+Y",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      0.707107
+     ]
+    ],
+    [
+     [
+      0.0,
+      0.707107
+     ],
+     [
+      0.707107,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C22",
+   "ops": [
+    "Y",
+    "H",
+    "S",
+    "H"
+   ],
+   "pauli": "Y",
+   "R1": "H,S,H",
+   "X_to": "-X",
+   "Z_to": "+Y",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      -0.707107
+     ]
+    ],
+    [
+     [
+      0.0,
+      0.707107
+     ],
+     [
+      -0.707107,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "C23",
+   "ops": [
+    "Z",
+    "H",
+    "S",
+    "H"
+   ],
+   "pauli": "Z",
+   "R1": "H,S,H",
+   "X_to": "-X",
+   "Z_to": "-Y",
+   "unitary": [
+    [
+     [
+      0.707107,
+      0.0
+     ],
+     [
+      0.0,
+      0.707107
+     ]
+    ],
+    [
+     [
+      0.0,
+      -0.707107
+     ],
+     [
+      -0.707107,
+      0.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "sequences": {
+  "1": [
+   {
+    "seq_id": 0,
+    "gates": [
+     "C08"
+    ],
+    "gates_ops": [
+     [
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S"
+    ],
+    "recovery": "C11",
+    "recovery_ops": [
+     "Z",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 1,
+    "gates": [
+     "C06"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H"
+    ],
+    "recovery": "C06",
+    "recovery_ops": [
+     "Y",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 2,
+    "gates": [
+     "C15"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S"
+    ],
+    "recovery": "C17",
+    "recovery_ops": [
+     "X",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 3,
+    "gates": [
+     "C17"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H"
+    ],
+    "recovery": "C15",
+    "recovery_ops": [
+     "Z",
+     "H",
+     "S"
+    ],
+    "recovery_class": "H,S"
+   },
+   {
+    "seq_id": 4,
+    "gates": [
+     "C11"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S"
+    ],
+    "recovery": "C08",
+    "recovery_ops": [
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 5,
+    "gates": [
+     "C03"
+    ],
+    "gates_ops": [
+     [
+      "Z"
+     ]
+    ],
+    "logical_classes": [
+     "I"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 6,
+    "gates": [
+     "C01"
+    ],
+    "gates_ops": [
+     [
+      "X"
+     ]
+    ],
+    "logical_classes": [
+     "I"
+    ],
+    "recovery": "C01",
+    "recovery_ops": [
+     "X"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 7,
+    "gates": [
+     "C12"
+    ],
+    "gates_ops": [
+     [
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S"
+    ],
+    "recovery": "C19",
+    "recovery_ops": [
+     "Z",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 8,
+    "gates": [
+     "C06"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H"
+    ],
+    "recovery": "C06",
+    "recovery_ops": [
+     "Y",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 9,
+    "gates": [
+     "C09"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S"
+    ],
+    "recovery": "C09",
+    "recovery_ops": [
+     "X",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 10,
+    "gates": [
+     "C04"
+    ],
+    "gates_ops": [
+     [
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H"
+    ],
+    "recovery": "C04",
+    "recovery_ops": [
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 11,
+    "gates": [
+     "C22"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 12,
+    "gates": [
+     "C14"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S"
+    ],
+    "recovery": "C18",
+    "recovery_ops": [
+     "Y",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 13,
+    "gates": [
+     "C22"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 14,
+    "gates": [
+     "C08"
+    ],
+    "gates_ops": [
+     [
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S"
+    ],
+    "recovery": "C11",
+    "recovery_ops": [
+     "Z",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 15,
+    "gates": [
+     "C06"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H"
+    ],
+    "recovery": "C06",
+    "recovery_ops": [
+     "Y",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 16,
+    "gates": [
+     "C04"
+    ],
+    "gates_ops": [
+     [
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H"
+    ],
+    "recovery": "C04",
+    "recovery_ops": [
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 17,
+    "gates": [
+     "C18"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H"
+    ],
+    "recovery": "C14",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S"
+    ],
+    "recovery_class": "H,S"
+   },
+   {
+    "seq_id": 18,
+    "gates": [
+     "C20"
+    ],
+    "gates_ops": [
+     [
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H"
+    ],
+    "recovery": "C21",
+    "recovery_ops": [
+     "X",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 19,
+    "gates": [
+     "C09"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S"
+    ],
+    "recovery": "C09",
+    "recovery_ops": [
+     "X",
+     "S"
+    ],
+    "recovery_class": "S"
+   }
+  ],
+  "2": [
+   {
+    "seq_id": 0,
+    "gates": [
+     "C09",
+     "C21"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S"
+     ],
+     [
+      "X",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H,S,H"
+    ],
+    "recovery": "C18",
+    "recovery_ops": [
+     "Y",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 1,
+    "gates": [
+     "C08",
+     "C15"
+    ],
+    "gates_ops": [
+     [
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H,S"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 2,
+    "gates": [
+     "C12",
+     "C02"
+    ],
+    "gates_ops": [
+     [
+      "H",
+      "S"
+     ],
+     [
+      "Y"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "I"
+    ],
+    "recovery": "C17",
+    "recovery_ops": [
+     "X",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 3,
+    "gates": [
+     "C13",
+     "C11"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S"
+    ],
+    "recovery": "C07",
+    "recovery_ops": [
+     "Z",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 4,
+    "gates": [
+     "C22",
+     "C18"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "S,H"
+    ],
+    "recovery": "C10",
+    "recovery_ops": [
+     "Y",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 5,
+    "gates": [
+     "C10",
+     "C15"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H,S"
+    ],
+    "recovery": "C21",
+    "recovery_ops": [
+     "X",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 6,
+    "gates": [
+     "C04",
+     "C08"
+    ],
+    "gates_ops": [
+     [
+      "H"
+     ],
+     [
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "S"
+    ],
+    "recovery": "C19",
+    "recovery_ops": [
+     "Z",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 7,
+    "gates": [
+     "C06",
+     "C12"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "H,S"
+    ],
+    "recovery": "C10",
+    "recovery_ops": [
+     "Y",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 8,
+    "gates": [
+     "C05",
+     "C10"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "H"
+     ],
+     [
+      "Y",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "S"
+    ],
+    "recovery": "C17",
+    "recovery_ops": [
+     "X",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 9,
+    "gates": [
+     "C10",
+     "C17"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "S"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "S,H"
+    ],
+    "recovery": "C05",
+    "recovery_ops": [
+     "X",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 10,
+    "gates": [
+     "C13",
+     "C04"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "H"
+    ],
+    "recovery": "C20",
+    "recovery_ops": [
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 11,
+    "gates": [
+     "C00",
+     "C16"
+    ],
+    "gates_ops": [
+     [],
+     [
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "S,H"
+    ],
+    "recovery": "C13",
+    "recovery_ops": [
+     "X",
+     "H",
+     "S"
+    ],
+    "recovery_class": "H,S"
+   },
+   {
+    "seq_id": 12,
+    "gates": [
+     "C13",
+     "C04"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "H"
+    ],
+    "recovery": "C20",
+    "recovery_ops": [
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 13,
+    "gates": [
+     "C23",
+     "C07"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H"
+    ],
+    "recovery": "C16",
+    "recovery_ops": [
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 14,
+    "gates": [
+     "C14",
+     "C04"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S"
+     ],
+     [
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "H"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 15,
+    "gates": [
+     "C16",
+     "C12"
+    ],
+    "gates_ops": [
+     [
+      "S",
+      "H"
+     ],
+     [
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "H,S"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 16,
+    "gates": [
+     "C09",
+     "C02"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S"
+     ],
+     [
+      "Y"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "I"
+    ],
+    "recovery": "C11",
+    "recovery_ops": [
+     "Z",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 17,
+    "gates": [
+     "C23",
+     "C06"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H"
+    ],
+    "recovery": "C19",
+    "recovery_ops": [
+     "Z",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 18,
+    "gates": [
+     "C09",
+     "C17"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "S,H"
+    ],
+    "recovery": "C04",
+    "recovery_ops": [
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 19,
+    "gates": [
+     "C01",
+     "C08"
+    ],
+    "gates_ops": [
+     [
+      "X"
+     ],
+     [
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "S"
+    ],
+    "recovery": "C09",
+    "recovery_ops": [
+     "X",
+     "S"
+    ],
+    "recovery_class": "S"
+   }
+  ],
+  "3": [
+   {
+    "seq_id": 0,
+    "gates": [
+     "C00",
+     "C13",
+     "C01"
+    ],
+    "gates_ops": [
+     [],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "X"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "H,S",
+     "I"
+    ],
+    "recovery": "C17",
+    "recovery_ops": [
+     "X",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 1,
+    "gates": [
+     "C04",
+     "C21",
+     "C07"
+    ],
+    "gates_ops": [
+     [
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "H,S,H",
+     "H"
+    ],
+    "recovery": "C09",
+    "recovery_ops": [
+     "X",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 2,
+    "gates": [
+     "C07",
+     "C11",
+     "C23"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "S",
+     "H,S,H"
+    ],
+    "recovery": "C11",
+    "recovery_ops": [
+     "Z",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 3,
+    "gates": [
+     "C03",
+     "C00",
+     "C04"
+    ],
+    "gates_ops": [
+     [
+      "Z"
+     ],
+     [],
+     [
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "I",
+     "H"
+    ],
+    "recovery": "C05",
+    "recovery_ops": [
+     "X",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 4,
+    "gates": [
+     "C17",
+     "C08",
+     "C22"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S",
+      "H"
+     ],
+     [
+      "S"
+     ],
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "S",
+     "H,S,H"
+    ],
+    "recovery": "C02",
+    "recovery_ops": [
+     "Y"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 5,
+    "gates": [
+     "C20",
+     "C13",
+     "C05"
+    ],
+    "gates_ops": [
+     [
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "X",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H,S",
+     "H"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 6,
+    "gates": [
+     "C05",
+     "C00",
+     "C22"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "H"
+     ],
+     [],
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "I",
+     "H,S,H"
+    ],
+    "recovery": "C12",
+    "recovery_ops": [
+     "H",
+     "S"
+    ],
+    "recovery_class": "H,S"
+   },
+   {
+    "seq_id": 7,
+    "gates": [
+     "C09",
+     "C20",
+     "C12"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S"
+     ],
+     [
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H,S,H",
+     "H,S"
+    ],
+    "recovery": "C12",
+    "recovery_ops": [
+     "H",
+     "S"
+    ],
+    "recovery_class": "H,S"
+   },
+   {
+    "seq_id": 8,
+    "gates": [
+     "C08",
+     "C05",
+     "C20"
+    ],
+    "gates_ops": [
+     [
+      "S"
+     ],
+     [
+      "X",
+      "H"
+     ],
+     [
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H",
+     "H,S,H"
+    ],
+    "recovery": "C07",
+    "recovery_ops": [
+     "Z",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 9,
+    "gates": [
+     "C05",
+     "C07",
+     "C02"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "H"
+     ],
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "Y"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "H",
+     "I"
+    ],
+    "recovery": "C02",
+    "recovery_ops": [
+     "Y"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 10,
+    "gates": [
+     "C23",
+     "C22",
+     "C09"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H,S,H",
+     "S"
+    ],
+    "recovery": "C11",
+    "recovery_ops": [
+     "Z",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 11,
+    "gates": [
+     "C19",
+     "C06",
+     "C01"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "X"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "H",
+     "I"
+    ],
+    "recovery": "C11",
+    "recovery_ops": [
+     "Z",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 12,
+    "gates": [
+     "C10",
+     "C06",
+     "C06"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "S"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H",
+     "H"
+    ],
+    "recovery": "C10",
+    "recovery_ops": [
+     "Y",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 13,
+    "gates": [
+     "C06",
+     "C01",
+     "C10"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "X"
+     ],
+     [
+      "Y",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "I",
+     "S"
+    ],
+    "recovery": "C17",
+    "recovery_ops": [
+     "X",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 14,
+    "gates": [
+     "C16",
+     "C13",
+     "C23"
+    ],
+    "gates_ops": [
+     [
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "H,S",
+     "H,S,H"
+    ],
+    "recovery": "C23",
+    "recovery_ops": [
+     "Z",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 15,
+    "gates": [
+     "C09",
+     "C04",
+     "C08"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S"
+     ],
+     [
+      "H"
+     ],
+     [
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H",
+     "S"
+    ],
+    "recovery": "C21",
+    "recovery_ops": [
+     "X",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 16,
+    "gates": [
+     "C14",
+     "C17",
+     "C02"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ],
+     [
+      "Y"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S,H",
+     "I"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 17,
+    "gates": [
+     "C23",
+     "C05",
+     "C11"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H"
+     ],
+     [
+      "Z",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H",
+     "S"
+    ],
+    "recovery": "C06",
+    "recovery_ops": [
+     "Y",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 18,
+    "gates": [
+     "C14",
+     "C16",
+     "C21"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S"
+     ],
+     [
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S,H",
+     "H,S,H"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 19,
+    "gates": [
+     "C03",
+     "C23",
+     "C02"
+    ],
+    "gates_ops": [
+     [
+      "Z"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "H,S,H",
+     "I"
+    ],
+    "recovery": "C23",
+    "recovery_ops": [
+     "Z",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   }
+  ],
+  "4": [
+   {
+    "seq_id": 0,
+    "gates": [
+     "C19",
+     "C08",
+     "C09",
+     "C09"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "S"
+     ],
+     [
+      "X",
+      "S"
+     ],
+     [
+      "X",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "S",
+     "S",
+     "S"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 1,
+    "gates": [
+     "C11",
+     "C09",
+     "C17",
+     "C21"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "X",
+      "S"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "S",
+     "S,H",
+     "H,S,H"
+    ],
+    "recovery": "C05",
+    "recovery_ops": [
+     "X",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 2,
+    "gates": [
+     "C15",
+     "C08",
+     "C06",
+     "C02"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S"
+     ],
+     [
+      "S"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "Y"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S",
+     "H",
+     "I"
+    ],
+    "recovery": "C02",
+    "recovery_ops": [
+     "Y"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 3,
+    "gates": [
+     "C23",
+     "C13",
+     "C19",
+     "C03"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H,S",
+     "S,H",
+     "I"
+    ],
+    "recovery": "C21",
+    "recovery_ops": [
+     "X",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 4,
+    "gates": [
+     "C07",
+     "C20",
+     "C16",
+     "C11"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "H,S,H",
+     "S,H",
+     "S"
+    ],
+    "recovery": "C06",
+    "recovery_ops": [
+     "Y",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 5,
+    "gates": [
+     "C12",
+     "C08",
+     "C16",
+     "C03"
+    ],
+    "gates_ops": [
+     [
+      "H",
+      "S"
+     ],
+     [
+      "S"
+     ],
+     [
+      "S",
+      "H"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S",
+     "S,H",
+     "I"
+    ],
+    "recovery": "C23",
+    "recovery_ops": [
+     "Z",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 6,
+    "gates": [
+     "C19",
+     "C06",
+     "C03",
+     "C18"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "Z"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "H",
+     "I",
+     "S,H"
+    ],
+    "recovery": "C05",
+    "recovery_ops": [
+     "X",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 7,
+    "gates": [
+     "C01",
+     "C18",
+     "C15",
+     "C09"
+    ],
+    "gates_ops": [
+     [
+      "X"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "H",
+      "S"
+     ],
+     [
+      "X",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "S,H",
+     "H,S",
+     "S"
+    ],
+    "recovery": "C08",
+    "recovery_ops": [
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 8,
+    "gates": [
+     "C00",
+     "C11",
+     "C10",
+     "C21"
+    ],
+    "gates_ops": [
+     [],
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "Y",
+      "S"
+     ],
+     [
+      "X",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "S",
+     "S",
+     "H,S,H"
+    ],
+    "recovery": "C21",
+    "recovery_ops": [
+     "X",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 9,
+    "gates": [
+     "C03",
+     "C01",
+     "C00",
+     "C10"
+    ],
+    "gates_ops": [
+     [
+      "Z"
+     ],
+     [
+      "X"
+     ],
+     [],
+     [
+      "Y",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "I",
+     "I",
+     "S"
+    ],
+    "recovery": "C11",
+    "recovery_ops": [
+     "Z",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 10,
+    "gates": [
+     "C06",
+     "C06",
+     "C07",
+     "C09"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "X",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "H",
+     "H",
+     "S"
+    ],
+    "recovery": "C19",
+    "recovery_ops": [
+     "Z",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 11,
+    "gates": [
+     "C11",
+     "C09",
+     "C15",
+     "C00"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "X",
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S"
+     ],
+     []
+    ],
+    "logical_classes": [
+     "S",
+     "S",
+     "H,S",
+     "I"
+    ],
+    "recovery": "C16",
+    "recovery_ops": [
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 12,
+    "gates": [
+     "C09",
+     "C14",
+     "C06",
+     "C13"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "S"
+     ],
+     [
+      "Y",
+      "H",
+      "S"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H,S",
+     "H",
+     "H,S"
+    ],
+    "recovery": "C12",
+    "recovery_ops": [
+     "H",
+     "S"
+    ],
+    "recovery_class": "H,S"
+   },
+   {
+    "seq_id": 13,
+    "gates": [
+     "C18",
+     "C11",
+     "C04",
+     "C22"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "H"
+     ],
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "S",
+     "H",
+     "H,S,H"
+    ],
+    "recovery": "C09",
+    "recovery_ops": [
+     "X",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 14,
+    "gates": [
+     "C00",
+     "C01",
+     "C13",
+     "C17"
+    ],
+    "gates_ops": [
+     [],
+     [
+      "X"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "I",
+     "H,S",
+     "S,H"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 15,
+    "gates": [
+     "C01",
+     "C23",
+     "C21",
+     "C06"
+    ],
+    "gates_ops": [
+     [
+      "X"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "H,S,H",
+     "H,S,H",
+     "H"
+    ],
+    "recovery": "C04",
+    "recovery_ops": [
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 16,
+    "gates": [
+     "C11",
+     "C07",
+     "C09",
+     "C20"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "X",
+      "S"
+     ],
+     [
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H",
+     "S",
+     "H,S,H"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 17,
+    "gates": [
+     "C23",
+     "C23",
+     "C18",
+     "C10"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H,S,H",
+     "S,H",
+     "S"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 18,
+    "gates": [
+     "C14",
+     "C08",
+     "C08",
+     "C23"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S"
+     ],
+     [
+      "S"
+     ],
+     [
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S",
+     "S",
+     "H,S,H"
+    ],
+    "recovery": "C09",
+    "recovery_ops": [
+     "X",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 19,
+    "gates": [
+     "C01",
+     "C17",
+     "C05",
+     "C00"
+    ],
+    "gates_ops": [
+     [
+      "X"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H"
+     ],
+     []
+    ],
+    "logical_classes": [
+     "I",
+     "S,H",
+     "H",
+     "I"
+    ],
+    "recovery": "C08",
+    "recovery_ops": [
+     "S"
+    ],
+    "recovery_class": "S"
+   }
+  ],
+  "5": [
+   {
+    "seq_id": 0,
+    "gates": [
+     "C02",
+     "C04",
+     "C19",
+     "C06",
+     "C18"
+    ],
+    "gates_ops": [
+     [
+      "Y"
+     ],
+     [
+      "H"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "H",
+     "S,H",
+     "H",
+     "S,H"
+    ],
+    "recovery": "C02",
+    "recovery_ops": [
+     "Y"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 1,
+    "gates": [
+     "C20",
+     "C13",
+     "C23",
+     "C07",
+     "C11"
+    ],
+    "gates_ops": [
+     [
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "Z",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H,S",
+     "H,S,H",
+     "H",
+     "S"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 2,
+    "gates": [
+     "C16",
+     "C04",
+     "C18",
+     "C18",
+     "C19"
+    ],
+    "gates_ops": [
+     [
+      "S",
+      "H"
+     ],
+     [
+      "H"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "H",
+     "S,H",
+     "S,H",
+     "S,H"
+    ],
+    "recovery": "C09",
+    "recovery_ops": [
+     "X",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 3,
+    "gates": [
+     "C13",
+     "C17",
+     "C07",
+     "C18",
+     "C23"
+    ],
+    "gates_ops": [
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S,H",
+     "H",
+     "S,H",
+     "H,S,H"
+    ],
+    "recovery": "C00",
+    "recovery_ops": [],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 4,
+    "gates": [
+     "C04",
+     "C15",
+     "C23",
+     "C23",
+     "C16"
+    ],
+    "gates_ops": [
+     [
+      "H"
+     ],
+     [
+      "Z",
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H",
+     "H,S",
+     "H,S,H",
+     "H,S,H",
+     "S,H"
+    ],
+    "recovery": "C06",
+    "recovery_ops": [
+     "Y",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 5,
+    "gates": [
+     "C03",
+     "C03",
+     "C20",
+     "C08",
+     "C10"
+    ],
+    "gates_ops": [
+     [
+      "Z"
+     ],
+     [
+      "Z"
+     ],
+     [
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "S"
+     ],
+     [
+      "Y",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "I",
+     "H,S,H",
+     "S",
+     "S"
+    ],
+    "recovery": "C23",
+    "recovery_ops": [
+     "Z",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 6,
+    "gates": [
+     "C22",
+     "C06",
+     "C08",
+     "C01",
+     "C03"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "S"
+     ],
+     [
+      "X"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H",
+     "S",
+     "I",
+     "I"
+    ],
+    "recovery": "C06",
+    "recovery_ops": [
+     "Y",
+     "H"
+    ],
+    "recovery_class": "H"
+   },
+   {
+    "seq_id": 7,
+    "gates": [
+     "C01",
+     "C16",
+     "C19",
+     "C04",
+     "C19"
+    ],
+    "gates_ops": [
+     [
+      "X"
+     ],
+     [
+      "S",
+      "H"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "H"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "S,H",
+     "S,H",
+     "H",
+     "S,H"
+    ],
+    "recovery": "C08",
+    "recovery_ops": [
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 8,
+    "gates": [
+     "C15",
+     "C16",
+     "C00",
+     "C11",
+     "C13"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S"
+     ],
+     [
+      "S",
+      "H"
+     ],
+     [],
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S,H",
+     "I",
+     "S",
+     "H,S"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 9,
+    "gates": [
+     "C01",
+     "C17",
+     "C09",
+     "C07",
+     "C18"
+    ],
+    "gates_ops": [
+     [
+      "X"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "S"
+     ],
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "S,H",
+     "S",
+     "H",
+     "S,H"
+    ],
+    "recovery": "C02",
+    "recovery_ops": [
+     "Y"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 10,
+    "gates": [
+     "C15",
+     "C20",
+     "C04",
+     "C01",
+     "C04"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S"
+     ],
+     [
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "H"
+     ],
+     [
+      "X"
+     ],
+     [
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "H,S,H",
+     "H",
+     "I",
+     "H"
+    ],
+    "recovery": "C08",
+    "recovery_ops": [
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 11,
+    "gates": [
+     "C02",
+     "C13",
+     "C11",
+     "C13",
+     "C01"
+    ],
+    "gates_ops": [
+     [
+      "Y"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "X"
+     ]
+    ],
+    "logical_classes": [
+     "I",
+     "H,S",
+     "S",
+     "H,S",
+     "I"
+    ],
+    "recovery": "C10",
+    "recovery_ops": [
+     "Y",
+     "S"
+    ],
+    "recovery_class": "S"
+   },
+   {
+    "seq_id": 12,
+    "gates": [
+     "C12",
+     "C19",
+     "C08",
+     "C08",
+     "C00"
+    ],
+    "gates_ops": [
+     [
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "S"
+     ],
+     [
+      "S"
+     ],
+     []
+    ],
+    "logical_classes": [
+     "H,S",
+     "S,H",
+     "S",
+     "S",
+     "I"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 13,
+    "gates": [
+     "C14",
+     "C20",
+     "C14",
+     "C15",
+     "C18"
+    ],
+    "gates_ops": [
+     [
+      "Y",
+      "H",
+      "S"
+     ],
+     [
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "H,S,H",
+     "H,S",
+     "H,S",
+     "S,H"
+    ],
+    "recovery": "C21",
+    "recovery_ops": [
+     "X",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 14,
+    "gates": [
+     "C16",
+     "C01",
+     "C12",
+     "C21",
+     "C22"
+    ],
+    "gates_ops": [
+     [
+      "S",
+      "H"
+     ],
+     [
+      "X"
+     ],
+     [
+      "H",
+      "S"
+     ],
+     [
+      "X",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "I",
+     "H,S",
+     "H,S,H",
+     "H,S,H"
+    ],
+    "recovery": "C03",
+    "recovery_ops": [
+     "Z"
+    ],
+    "recovery_class": "I"
+   },
+   {
+    "seq_id": 15,
+    "gates": [
+     "C19",
+     "C06",
+     "C11",
+     "C01",
+     "C18"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "H"
+     ],
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "X"
+     ],
+     [
+      "Y",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S,H",
+     "H",
+     "S",
+     "I",
+     "S,H"
+    ],
+    "recovery": "C15",
+    "recovery_ops": [
+     "Z",
+     "H",
+     "S"
+    ],
+    "recovery_class": "H,S"
+   },
+   {
+    "seq_id": 16,
+    "gates": [
+     "C23",
+     "C13",
+     "C17",
+     "C09",
+     "C17"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "H",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "S"
+     ],
+     [
+      "X",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "H,S,H",
+     "H,S",
+     "S,H",
+     "S",
+     "S,H"
+    ],
+    "recovery": "C19",
+    "recovery_ops": [
+     "Z",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 17,
+    "gates": [
+     "C11",
+     "C08",
+     "C15",
+     "C19",
+     "C21"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "S"
+     ],
+     [
+      "Z",
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "X",
+      "H",
+      "S",
+      "H"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "S",
+     "H,S",
+     "S,H",
+     "H,S,H"
+    ],
+    "recovery": "C22",
+    "recovery_ops": [
+     "Y",
+     "H",
+     "S",
+     "H"
+    ],
+    "recovery_class": "H,S,H"
+   },
+   {
+    "seq_id": 18,
+    "gates": [
+     "C11",
+     "C04",
+     "C07",
+     "C19",
+     "C10"
+    ],
+    "gates_ops": [
+     [
+      "Z",
+      "S"
+     ],
+     [
+      "H"
+     ],
+     [
+      "Z",
+      "H"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "S",
+     "H",
+     "H",
+     "S,H",
+     "S"
+    ],
+    "recovery": "C17",
+    "recovery_ops": [
+     "X",
+     "S",
+     "H"
+    ],
+    "recovery_class": "S,H"
+   },
+   {
+    "seq_id": 19,
+    "gates": [
+     "C12",
+     "C19",
+     "C16",
+     "C10",
+     "C10"
+    ],
+    "gates_ops": [
+     [
+      "H",
+      "S"
+     ],
+     [
+      "Z",
+      "S",
+      "H"
+     ],
+     [
+      "S",
+      "H"
+     ],
+     [
+      "Y",
+      "S"
+     ],
+     [
+      "Y",
+      "S"
+     ]
+    ],
+    "logical_classes": [
+     "H,S",
+     "S,H",
+     "S,H",
+     "S",
+     "S"
+    ],
+    "recovery": "C13",
+    "recovery_ops": [
+     "X",
+     "H",
+     "S"
+    ],
+    "recovery_class": "H,S"
+   }
+  ]
+ },
+ "m_memory": {
+  "first_gate": "C20",
+  "first_gate_ops": [
+   "H",
+   "S",
+   "H"
+  ],
+  "second_gate": "C21",
+  "second_gate_ops": [
+   "X",
+   "H",
+   "S",
+   "H"
+  ],
+  "note": "HSH = sqrt(X) on every data qubit; the second gate is its exact inverse. No QEC cycle after the second gate."
+ },
+ "gate_usage_counts": {
+  "C00": 11,
+  "C01": 17,
+  "C02": 8,
+  "C03": 10,
+  "C04": 17,
+  "C05": 7,
+  "C06": 18,
+  "C07": 11,
+  "C08": 18,
+  "C09": 18,
+  "C10": 12,
+  "C11": 16,
+  "C12": 9,
+  "C13": 15,
+  "C14": 8,
+  "C15": 11,
+  "C16": 12,
+  "C17": 12,
+  "C18": 13,
+  "C19": 13,
+  "C20": 10,
+  "C21": 8,
+  "C22": 9,
+  "C23": 17
+ }
+}

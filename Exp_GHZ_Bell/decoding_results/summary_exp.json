@@ -1,0 +1,201 @@
+{
+ "Bell_H_X": {
+  "decoder": "ml",
+  "circuit_sha1": "a84f83ee4ceec050",
+  "shots": 44962,
+  "failures": 3806,
+  "P_fail": 0.08464925937458298,
+  "P_fail_err": 0.0013127515487522136,
+  "per_observable_error": [
+   0.08464925937458298
+  ],
+  "raw_per_observable_error": [
+   0.39126373381966995
+  ],
+  "relay_converged": 44962,
+  "mip_attempted": 0,
+  "mip_success": 0,
+  "mip_timeout": 0,
+  "relay_seconds": 0.05734968185424805,
+  "mip_seconds": 0.0,
+  "state": "Bell_H",
+  "readout_basis": "X",
+  "observables": [
+   "X1X2"
+  ],
+  "stabilizers": {
+   "X1X2": [
+    0.830701481250834,
+    0.0026256331027725943
+   ]
+  },
+  "p_all": [
+   0.915350740625417,
+   0.001312816551386297
+  ],
+  "stabilizers_raw": {
+   "X1X2": [
+    0.2174725323606601,
+    0.004603170381115695
+   ]
+  },
+  "p_all_raw": [
+   0.60873626618033,
+   0.0023015851905578474
+  ]
+ },
+ "Bell_H_Z": {
+  "decoder": "ml",
+  "circuit_sha1": "46bf352a4960516b",
+  "shots": 45058,
+  "failures": 10354,
+  "P_fail": 0.2297927116161392,
+  "P_fail_err": 0.001981919367404936,
+  "per_observable_error": [
+   0.2297927116161392
+  ],
+  "raw_per_observable_error": [
+   0.3056948821518931
+  ],
+  "relay_converged": 45058,
+  "mip_attempted": 0,
+  "mip_success": 0,
+  "mip_timeout": 0,
+  "relay_seconds": 0.08382177352905273,
+  "mip_seconds": 0.0,
+  "state": "Bell_H",
+  "readout_basis": "Z",
+  "observables": [
+   "Z1Z2"
+  ],
+  "stabilizers": {
+   "Z1Z2": [
+    0.5404145767677215,
+    0.003963875024049244
+   ]
+  },
+  "p_all": [
+   0.7702072883838608,
+   0.001981937512024622
+  ],
+  "stabilizers_raw": {
+   "Z1Z2": [
+    0.3886102356962138,
+    0.00434075247981342
+   ]
+  },
+  "p_all_raw": [
+   0.6943051178481069,
+   0.00217037623990671
+  ]
+ },
+ "GHZ_X": {
+  "decoder": "ml",
+  "circuit_sha1": "07c756ee81968937",
+  "shots": 47315,
+  "failures": 6565,
+  "P_fail": 0.13875092465391525,
+  "P_fail_err": 0.0015892159132371419,
+  "per_observable_error": [
+   0.09514952974743739,
+   0.08813272746486316
+  ],
+  "raw_per_observable_error": [
+   0.22910282151537567,
+   0.26889992602768675
+  ],
+  "relay_converged": 47315,
+  "mip_attempted": 0,
+  "mip_success": 0,
+  "mip_timeout": 0,
+  "relay_seconds": 0.11302542686462402,
+  "mip_seconds": 0.0,
+  "state": "GHZ",
+  "readout_basis": "X",
+  "observables": [
+   "X2X3",
+   "X3X4"
+  ],
+  "stabilizers": {
+   "X2X3": [
+    0.8097009405051252,
+    0.002697986532542471
+   ],
+   "X3X4": [
+    0.8237345450702737,
+    0.002606659871639861
+   ],
+   "X2X3*X3X4": [
+    0.81156081580894,
+    0.0026861505680373775
+   ]
+  },
+  "p_all": [
+   0.8612490753460847,
+   0.0015892525919523456
+  ],
+  "stabilizers_raw": {
+   "X2X3": [
+    0.5417943569692487,
+    0.0038640953469555794
+   ],
+   "X3X4": [
+    0.4622001479446265,
+    0.004076775742543087
+   ],
+   "X2X3*X3X4": [
+    0.305040684772271,
+    0.004378176194842659
+   ]
+  },
+  "p_all_raw": [
+   0.5772587974215365,
+   0.0022710326170267588
+  ]
+ },
+ "GHZ_Z": {
+  "decoder": "ml",
+  "circuit_sha1": "fce893958bcd8b12",
+  "shots": 47054,
+  "failures": 10342,
+  "P_fail": 0.21979002847791898,
+  "P_fail_err": 0.0019090243451423807,
+  "per_observable_error": [
+   0.21979002847791898
+  ],
+  "raw_per_observable_error": [
+   0.2734305266289795
+  ],
+  "relay_converged": 47054,
+  "mip_attempted": 0,
+  "mip_success": 0,
+  "mip_timeout": 0,
+  "relay_seconds": 0.07576203346252441,
+  "mip_seconds": 0.0,
+  "state": "GHZ",
+  "readout_basis": "Z",
+  "observables": [
+   "Z2Z3Z4"
+  ],
+  "stabilizers": {
+   "Z2Z3Z4": [
+    0.5604199430441621,
+    0.003818085841809909
+   ]
+  },
+  "p_all": [
+   0.780209971522081,
+   0.0019090429209049544
+  ],
+  "stabilizers_raw": {
+   "Z2Z3Z4": [
+    0.453138946742041,
+    0.004109568079510379
+   ]
+  },
+  "p_all_raw": [
+   0.7265694733710205,
+   0.0020547840397551896
+  ]
+ }
+}

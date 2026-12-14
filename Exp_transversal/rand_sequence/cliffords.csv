@@ -1,0 +1,25 @@
+id,ops (time order),X ->,Z ->,logical class (R1)
+C00,I,+X,+Z,I
+C01,X,+X,-Z,I
+C02,Y,-X,-Z,I
+C03,Z,-X,+Z,I
+C04,H,+Z,+X,H
+C05,XH,+Z,-X,H
+C06,YH,-Z,-X,H
+C07,ZH,-Z,+X,H
+C08,S,+Y,+Z,S
+C09,XS,+Y,-Z,S
+C10,YS,-Y,-Z,S
+C11,ZS,-Y,+Z,S
+C12,HS,+Z,+Y,"H,S"
+C13,XHS,+Z,-Y,"H,S"
+C14,YHS,-Z,-Y,"H,S"
+C15,ZHS,-Z,+Y,"H,S"
+C16,SH,-Y,+X,"S,H"
+C17,XSH,-Y,-X,"S,H"
+C18,YSH,+Y,-X,"S,H"
+C19,ZSH,+Y,+X,"S,H"
+C20,HSH,+X,-Y,"H,S,H"
+C21,XHSH,+X,+Y,"H,S,H"
+C22,YHSH,-X,+Y,"H,S,H"
+C23,ZHSH,-X,-Y,"H,S,H"
